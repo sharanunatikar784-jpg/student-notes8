@@ -1,0 +1,13 @@
+mkdir exp9,  cd,   git init,    echo"initial project" >>project.txt,   git add project.txt,   git commit -m"initial project commit"
+git switch -c feature,  echo "project updated 1" >>project.txt,  git add project.txt,   git commit -m"project commit 1"
+continue upto  echo "project updated 5" 
+cat project.txt
+git checkout master
+ls -la
+cat project.txt
+git log feature --oneline
+git log --oneline
+git cherry-pick (id num then enter)
+cat project.txt
+git cherry-pick (id of commit 1^..id of commit5)
+git cherry -v feature master
